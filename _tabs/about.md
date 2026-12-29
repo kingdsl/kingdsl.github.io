@@ -8,4 +8,4 @@ order: 4
 
 >I'd like you to read more about my future projects and thoughts, which I'll be posting here.
 
-![alt text](https://kingdsl.github.io/assets/img/favicons/ms-icon-310x310.png "Title")
+![alt text](https://i.imgur.com/LTMT4oc.png "Title")
